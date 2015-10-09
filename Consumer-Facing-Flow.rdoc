@@ -1,4 +1,3 @@
-= Consumer Facing
 Features: design so that this is account extensible
 
 

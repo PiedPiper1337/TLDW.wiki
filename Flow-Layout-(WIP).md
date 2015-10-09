@@ -1,9 +1,7 @@
-1. Consumer Facing
-	Features:
-		*design so that this is account extensible
-
+Consumer Facing
+	Features: design so that this is account extensible
 		Menu:
-			list of restaurants on CPP to order from (each restaurant has a estimated colored wait timer)
+				list of restaurants on CPP to order from (each restaurant has a estimated colored wait timer)
 
 				list of available food items (or permutations, eg: qdoba, panda, subway)
 
@@ -30,6 +28,6 @@
 
 
 
-2. Business Facing
+Business Facing
 	
 	

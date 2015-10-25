@@ -15,3 +15,9 @@ https://developers.google.com/youtube/v3/docs/captions#id
 https://developers.google.com/resources/api-libraries/documentation/youtube/v3/java/latest/
 
 
+Using Selenium:
+http://www.seleniumhq.org/download/maven.jsp
+https://seleniumhq.github.io/selenium/docs/api/java/index.html
+https://github.com/joshlarsen/yt-captions/blob/master/yt_captions.rb
+
+

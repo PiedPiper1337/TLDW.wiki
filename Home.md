@@ -19,5 +19,5 @@ Using Selenium:
 http://www.seleniumhq.org/download/maven.jsp
 https://seleniumhq.github.io/selenium/docs/api/java/index.html
 https://github.com/joshlarsen/yt-captions/blob/master/yt_captions.rb
-
+http://docs.seleniumhq.org/docs/04_webdriver_advanced.jsp#explicit-and-implicit-waits
 

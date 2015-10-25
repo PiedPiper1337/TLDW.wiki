@@ -18,6 +18,10 @@ https://developers.google.com/resources/api-libraries/documentation/youtube/v3/j
 Using Selenium:
 http://www.seleniumhq.org/download/maven.jsp
 https://seleniumhq.github.io/selenium/docs/api/java/index.html
-https://github.com/joshlarsen/yt-captions/blob/master/yt_captions.rb
 http://docs.seleniumhq.org/docs/04_webdriver_advanced.jsp#explicit-and-implicit-waits
+
+
+to install ruby libraries, use sudo gem install "whateverlibrary"
+https://github.com/ariya/phantomjs/issues/12900
+https://github.com/joshlarsen/yt-captions/blob/master/yt_captions.rb
 
